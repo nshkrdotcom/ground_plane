@@ -1,7 +1,3 @@
-unless Code.ensure_loaded?(DependencySources) do
-  Code.require_file("build_support/dependency_sources.exs", __DIR__)
-end
-
 Code.require_file("build_support/workspace_contract.exs", __DIR__)
 
 defmodule GroundPlane.Workspace.MixProject do
@@ -49,12 +45,13 @@ defmodule GroundPlane.Workspace.MixProject do
   end
 
   defp deps do
-    DependencySources.deps(__DIR__) ++
-      [
-        {:credo, "~> 1.7", only: [:dev, :test], runtime: false},
-        {:dialyxir, "~> 1.4", only: [:dev, :test], runtime: false},
-        {:ex_doc, "~> 0.40.1", only: :dev, runtime: false}
-      ]
+    [
+      {:blitz, "~> 0.3.0", runtime: false},
+      {:weld, "~> 0.8.2", only: [:dev, :test], runtime: false},
+      {:credo, "~> 1.7", only: [:dev, :test], runtime: false},
+      {:dialyxir, "~> 1.4", only: [:dev, :test], runtime: false},
+      {:ex_doc, "~> 0.40.1", only: :dev, runtime: false}
+    ]
   end
 
   defp aliases do

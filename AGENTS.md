@@ -33,11 +33,14 @@ Do not invent raw `temporal server start-dev` commands for normal work. Do not r
 
 ## Dependency Sources
 
-- Dependency source selection is handled by `build_support/dependency_sources.exs` and `build_support/dependency_sources.config.exs`.
-- Local dependency overrides use `.dependency_sources.local.exs`.
+- This repository has no switchable cross-repository dependency and therefore needs no
+  MWO carrier seam. Blitz and Weld remain ordinary committed Hex tuples in `mix.exs`.
+- If a switchable cross-repository dependency is added later, use MWO's documented
+  tuple-first `workspace_dep(committed_tuple)` seam and XDG operator source preferences;
+  do not install a repository-local dependency-source helper.
 - Dependency source selection must not use environment variables.
-- Same-repo workspace package paths may stay in their local `mix.exs` files; cross-repo dependencies that need fallback behavior belong in the dependency-source manifest.
-- Weld checks helper drift, dependency-source manifests, clone/publish checks, and publish order for this repo; keep the committed dependency on the released Hex Weld line.
+- Same-repo workspace package paths may stay in their local `mix.exs` files.
+- Keep the committed dependency on the released Hex Weld line.
 
 ## Runtime Env
 
