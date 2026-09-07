@@ -142,7 +142,6 @@ defmodule GroundPlane.Contracts.ArtifactDescriptor do
       {:ok, descriptor}
     else
       {:error, _reason} = error -> error
-      _other -> {:error, :invalid_artifact_descriptor}
     end
   end
 

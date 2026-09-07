@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-09-07 release preparation
+
+- Prepare GroundPlane Contracts 0.1.1 with warning-free artifact validation.
+- Load the Weld contract once across both verification tasks and align its Contracts version with the package.
+- Use the plain `v0.1.1` tag for this Contracts release; existing tags remain immutable.
+
 All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),

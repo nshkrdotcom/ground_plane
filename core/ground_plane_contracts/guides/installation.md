@@ -2,10 +2,10 @@
 
 ## Hex
 
-After 0.1.0 is published, add the package to `mix.exs`:
+After 0.1.1 is published, add the package to `mix.exs`:
 
 ```elixir
-{:ground_plane_contracts, "~> 0.1.0"}
+{:ground_plane_contracts, "~> 0.1.1"}
 ```
 
 ## Release-candidate source

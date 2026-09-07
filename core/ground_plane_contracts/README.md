@@ -14,11 +14,11 @@ handoff states, leases, fences, and checkpoints.
 
 ## Installation
 
-Add the package from Hex after 0.1.0 is published:
+Add the package from Hex after 0.1.1 is published:
 
 ```elixir
 def deps do
-  [{:ground_plane_contracts, "~> 0.1.0"}]
+  [{:ground_plane_contracts, "~> 0.1.1"}]
 end
 ```
 

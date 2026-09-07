@@ -1,7 +1,7 @@
 defmodule GroundPlane.Contracts.MixProject do
   use Mix.Project
 
-  @version "0.1.0"
+  @version "0.1.1"
   @source_url "https://github.com/nshkrdotcom/ground_plane"
 
   def project do
@@ -47,7 +47,9 @@ defmodule GroundPlane.Contracts.MixProject do
   defp docs do
     [
       main: "readme",
-      source_ref: "ground_plane_contracts-v#{@version}",
+      source_ref: "v#{@version}",
+      source_url_pattern:
+        "#{@source_url}/blob/v#{@version}/core/ground_plane_contracts/%{path}#L%{line}",
       source_url: @source_url,
       logo: "assets/ground_plane_contracts.svg",
       assets: %{"assets" => "assets"},

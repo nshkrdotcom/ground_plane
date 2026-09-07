@@ -13,12 +13,12 @@ defmodule GroundPlane.Contracts.PackageReleaseTest do
 
   @forbidden_entries ~w(deps _build .git examples priv/plts credentials)
 
-  test "project declares the public 0.1.0 package metadata" do
+  test "project declares the public 0.1.1 package metadata" do
     project = Mix.Project.config()
     package = Keyword.fetch!(project, :package)
 
     assert project[:app] == :ground_plane_contracts
-    assert project[:version] == "0.1.0"
+    assert project[:version] == "0.1.1"
     assert project[:elixir] == "~> 1.19"
     assert package[:name] == "ground_plane_contracts"
     assert package[:licenses] == ["MIT"]
@@ -43,7 +43,7 @@ defmodule GroundPlane.Contracts.PackageReleaseTest do
     docs = Mix.Project.config() |> Keyword.fetch!(:docs)
 
     assert docs[:main] == "readme"
-    assert docs[:source_ref] == "ground_plane_contracts-v0.1.0"
+    assert docs[:source_ref] == "v0.1.1"
     assert docs[:source_url] == "https://github.com/nshkrdotcom/ground_plane"
     assert docs[:logo] == "assets/ground_plane_contracts.svg"
     assert docs[:assets] == %{"assets" => "assets"}
@@ -75,7 +75,8 @@ defmodule GroundPlane.Contracts.PackageReleaseTest do
     assert readme =~ "https://github.com/nshkrdotcom/ground_plane"
     assert readme =~ "license-MIT"
     assert license =~ "Copyright (c) 2026 nshkrdotcom"
-    assert changelog == "# Changelog\n\n## 0.1.0 - 2026-07-13\n\n- Initial release.\n"
+    assert changelog =~ "## 0.1.1 - 2026-09-07"
+    assert changelog =~ "## 0.1.0 - 2026-07-13\n\n- Initial release."
     assert logo =~ ~s(viewBox="0 0 200 200")
     assert logo =~ ~s(width="200" height="200")
   end
