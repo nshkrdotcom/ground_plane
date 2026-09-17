@@ -75,7 +75,7 @@ defmodule GroundPlane.Contracts.PackageReleaseTest do
     assert readme =~ "https://github.com/nshkrdotcom/ground_plane"
     assert readme =~ "license-MIT"
     assert license =~ "Copyright (c) 2026 nshkrdotcom"
-    assert changelog =~ "## 0.1.1 - 2026-09-07"
+    assert changelog =~ "## 0.1.1 - 2026-09-17"
     assert changelog =~ "## 0.1.0 - 2026-07-13\n\n- Initial release."
     assert logo =~ ~s(viewBox="0 0 200 200")
     assert logo =~ ~s(width="200" height="200")
