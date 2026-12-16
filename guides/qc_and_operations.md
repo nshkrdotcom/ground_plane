@@ -32,11 +32,7 @@ GroundPlane changes must keep these obligations green:
 GroundPlane must not read, store, lease, or materialize provider credentials.
 It has no GitHub or Linear live command surface. Any higher proof that uses
 GroundPlane primitives and reaches those providers must be run by the higher
-owner with:
-
-```bash
-~/scripts/with_bash_secrets
-```
+owner with provider credentials configured.
 
 ## Tenant, Observability, And Replay
 

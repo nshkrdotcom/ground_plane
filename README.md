@@ -113,7 +113,7 @@ payloads or secret-shaped maps.
 The cross-stack proof that consumes these primitives is owned by StackLab:
 
 ```bash
-cd /home/home/p/g/n/stack_lab
+cd ../stack_lab
 MIX_ENV=test mix stack_lab.synapse.staged_live.v1 --json
 ```
 
@@ -208,18 +208,18 @@ MIT. Copyright (c) 2026 nshkrdotcom.
 
 ## Temporal developer environment
 
-Temporal runtime development is managed from `/home/home/p/g/n/mezzanine`
+Temporal runtime development is managed from `mezzanine`
 through the repo-owned `just` workflow. Do not start ad hoc Temporal processes
 or rely on the `temporal` CLI as the implementation runbook.
 
 ## Native Temporal development substrate
 
-Temporal runtime development is managed from `/home/home/p/g/n/mezzanine` through the repo-owned `just` workflow, not by manually starting ad hoc Temporal processes.
+Temporal runtime development is managed from `mezzanine` through the repo-owned `just` workflow, not by manually starting ad hoc Temporal processes.
 
 Use:
 
 ```bash
-cd /home/home/p/g/n/mezzanine
+cd ../mezzanine
 just dev-up
 just dev-status
 just dev-logs
@@ -256,7 +256,7 @@ Operational rules:
   semantics. Primitive code should be nameable without product/provider words.
 - GroundPlane does not own live-provider commands. If a higher proof command
   using GroundPlane primitives reaches GitHub or Linear, the higher owner must
-  prefix that command with `~/scripts/with_bash_secrets`.
+  supply provider credentials.
 - Local development uses `mix ci`, package-local tests, and release artifact
   commands when contract artifacts change.
 - Evidence is emitted through package tests, projection smoke examples,
